@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Curso Online: Domine o Desenvolvimento Web</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">SeuLogoAqui</div>
+        <nav>
+            <ul>
+                <li><a href="#curso">O Curso</a></li>
+                <li><a href="#beneficios">Benefícios</a></li>
+                <li><a href="#matricula" class="cta-nav">Matricule-se Agora!</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="curso" class="hero">
+            <h1>O ÚNICO Curso de Web que Você Vai Precisar</h1>
+            <p class="subtitulo">Aprenda HTML, CSS e JavaScript do zero ao profissional em 8 semanas.</p>
+            <a href="#matricula" class="botao-principal">Comece a Aprender Hoje!</a>
+        </section>
+
+        <section id="beneficios" class="beneficios">
+            <h2>O Que Você Vai Conquistar</h2>
+            <div class="grid-beneficios">
+                <div class="card">
+                    <h3>📚 8 Módulos Completos</h3>
+                    <p>Conteúdo organizado para te guiar passo a passo, mesmo que você seja iniciante.</p>
+                </div>
+                <div class="card">
+                    <h3>🚀 Projeto Prático</h3>
+                    <p>Desenvolva um site completo para o seu portfólio e saia pronto para o mercado.</p>
+                </div>
+                <div class="card">
+                    <h3>🎓 Certificado</h3>
+                    <p>Certificado de conclusão reconhecido para impulsionar sua carreira.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="matricula" class="formulario-secao">
+            <h2>Garanta Sua Vaga com 50% de Desconto!</h2>
+            <form id="formMatricula">
+                <div class="campo">
+                    <label for="nome">Nome Completo:</label>
+                    <input type="text" id="nome" name="nome" required>
+                </div>
+                <div class="campo">
+                    <label for="email">Seu Melhor Email:</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+                <button type="submit" class="botao-principal">FINALIZAR MATRÍCULA</button>
+                <p id="mensagemErro" class="mensagem-erro"></p>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Academia Dev. | Todos os direitos reservados. | Termos de Uso.</p>
+    </footer>
+
+    <script src="script.js" defer></script>
+</body>
+</html>

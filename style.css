@@ -1,0 +1,205 @@
+/* Variáveis para fácil manutenção */
+:root {
+    --cor-principal: #007BFF; /* Azul para destaque */
+    --cor-secundaria: #28a745; /* Verde para CTA (conversão) */
+    --cor-fundo: #f8f9fa;
+    --cor-texto: #333;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    background-color: var(--cor-fundo);
+    color: var(--cor-texto);
+}
+
+/* Header */
+header {
+    background: #fff;
+    border-bottom: 3px solid var(--cor-principal);
+    padding: 15px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: var(--cor-principal);
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+}
+
+nav ul li a {
+    color: var(--cor-texto);
+    text-decoration: none;
+    padding: 0 15px;
+    font-weight: 500;
+}
+
+/* Botão de Navegação CTA */
+.cta-nav {
+    background-color: var(--cor-secundaria);
+    color: white !important; /* !important para garantir a cor */
+    padding: 8px 15px;
+    border-radius: 5px;
+    transition: background-color 0.3s;
+}
+
+.cta-nav:hover {
+    background-color: #1e7e34;
+}
+
+/* Estilo dos Botões Principais (CTA) */
+.botao-principal {
+    display: inline-block;
+    background-color: var(--cor-secundaria);
+    color: white;
+    padding: 15px 30px;
+    text-decoration: none;
+    font-size: 1.2rem;
+    font-weight: bold;
+    border-radius: 8px;
+    border: none;
+    cursor: pointer;
+    transition: background-color 0.3s, transform 0.2s;
+    margin-top: 20px;
+}
+
+.botao-principal:hover {
+    background-color: #1e7e34;
+    transform: translateY(-2px);
+}
+
+/* Seções */
+section {
+    padding: 60px 5%;
+    text-align: center;
+}
+
+/* HERO Section */
+.hero {
+    background-color: var(--cor-principal);
+    color: white;
+    padding: 80px 5%;
+}
+
+.hero h1 {
+    font-size: 3rem;
+    margin-bottom: 10px;
+}
+
+.subtitulo {
+    font-size: 1.4rem;
+    margin-bottom: 30px;
+}
+
+/* Seção Benefícios (Grid Layout) */
+.beneficios {
+    background-color: #ffffff;
+}
+
+.grid-beneficios {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 20px;
+    margin-top: 40px;
+}
+
+.card {
+    background: var(--cor-fundo);
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.card h3 {
+    color: var(--cor-principal);
+    margin-bottom: 10px;
+}
+
+/* Seção Formulário */
+.formulario-secao {
+    background-color: #e9ecef;
+    border-top: 5px solid var(--cor-secundaria);
+}
+
+#formMatricula {
+    max-width: 500px;
+    margin: 20px auto;
+    background: #fff;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.1);
+    text-align: left;
+}
+
+.campo {
+    margin-bottom: 15px;
+}
+
+.campo label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+.campo input[type="text"],
+.campo input[type="email"] {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 1rem;
+}
+
+.mensagem-erro {
+    color: red;
+    font-weight: bold;
+    margin-top: 10px;
+    display: none; /* Escondido por padrão */
+}
+
+/* Footer */
+footer {
+    background: #343a40;
+    color: #ccc;
+    text-align: center;
+    padding: 20px 0;
+    font-size: 0.9rem;
+}
+
+/* Responsividade (Ajustes para Mobile) */
+@media (max-width: 768px) {
+    header {
+        flex-direction: column;
+    }
+    nav ul {
+        margin-top: 15px;
+        flex-wrap: wrap; /* Permite que os itens quebrem a linha */
+        justify-content: center;
+    }
+    nav ul li {
+        margin: 5px 10px;
+    }
+    .hero h1 {
+        font-size: 2rem;
+    }
+    .subtitulo {
+        font-size: 1.2rem;
+    }
+    .botao-principal {
+        width: 90%; /* Ocupa quase a largura total no mobile */
+        padding: 12px 20px;
+    }
+}
